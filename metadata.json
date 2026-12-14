@@ -1,0 +1,8 @@
+{
+  "name": "NexSightS — 20s Ad Studio & Unified Console",
+  "description": "Interactive 20-second Facebook ad motion preview, storyboard cue sheet, and live unified security console explorer for NexSightS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
